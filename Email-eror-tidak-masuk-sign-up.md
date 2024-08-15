@@ -1,3 +1,10 @@
+Terjadi karena kemungkina password email sudah expire 👍 
+
+![image](https://github.com/user-attachments/assets/928e4706-5186-4473-9edb-8cb47ebcb5fe)
+
+
+Solusi 👍 
+
 1. login ke sysop melalui termius /putty.exe
 
 2. 
